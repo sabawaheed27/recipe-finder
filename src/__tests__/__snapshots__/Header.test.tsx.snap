@@ -1,0 +1,40 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Header Component matches snapshot for default props 1`] = `
+<DocumentFragment>
+  <header
+    class="bg-gradient-to-r from-rose-400 via-orange-300 to-yellow-300 p-6 py-6 mb-6"
+  >
+    <div
+      class="container flex items-center justify-between"
+    >
+      <div>
+        <h1
+          class=" text-3xl font-extrabold text-white"
+          role="heading"
+        >
+          Snapshot Test
+        </h1>
+      </div>
+      <div
+        class="flex items-center gap-3"
+      >
+        <span
+          class="text-white px-3 py-1 rounded bg-white/20"
+        >
+          Favorites: 
+          <strong>
+            10
+          </strong>
+        </span>
+        <button
+          aria-label="focus-search"
+          class="px-3 py-2 bg-white text-slate-800 rounded shadow hover:bg-white/90"
+        >
+          Focus search
+        </button>
+      </div>
+    </div>
+  </header>
+</DocumentFragment>
+`;
